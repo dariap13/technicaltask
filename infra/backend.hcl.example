@@ -1,0 +1,5 @@
+bucket         = "replace-with-bootstrap-output"
+key            = "infra/dev/terraform.tfstate"
+region         = "eu-central-1"
+dynamodb_table = "replace-with-bootstrap-output"
+encrypt        = true
